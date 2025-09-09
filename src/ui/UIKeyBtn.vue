@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import {computed,ref} from 'vue'
 const props =withDefaults(defineProps<{
   value:string
 
@@ -14,6 +13,7 @@ const props =withDefaults(defineProps<{
     <div class="ui-key-btn">{{ props.value }}</div>
   </div>
 </template>
+
 
 <style lang="scss" scoped>
 .ui-key-btn{
